@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.naveen.themeswitch"
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.naveen.themeswitch"
-        minSdk = 35
-        targetSdk = 36
+        minSdk = 24
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
 
